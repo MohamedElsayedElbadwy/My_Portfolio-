@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <script 
+      type="module" 
+      src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js">
+    </script>
+  </head>
+  <body>
+
+    <header class="header">
+
+      <a href="#home" class="logo">
+         Ai <span>Engineer</span>
+      </a>
+
+      <i class="bx bx-menu" id="menu-icon"></i>
+
+      <nav class="navbar">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      
+      <button class="gradiant-button">Contact Me</button>
+
+   </header>
+   <section class="home" id="home">
+      <div class="home-content">
+         <h1>Welcome to <span>Mohamed Elsayed</span> Space</h1>
+         <h3>I'm a <span>AI Engineer</span></h3>
+         <p>
+            Based in <span>Egypt</span>,Turning data into intelligence. I specialize in building end-to-end AI pipelines and predictive models that solve real-world problems.
+            Whether it's data engineering or deep learning, I leverage tools like PyTorch and TensorFlow to drive innovation and operational efficiency 
+         </p>
+
+         <div class="social-icons">
+            <a href="https://www.linkedin.com/in/mohamad-elsayed-b26955348?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noopener noreferrer">
+               <i class="bx bxl-linkedin-square"></i>
+            </a>
+
+         <a href="https://github.com/MohamedElsayedElbadwy" target="_blank" rel="noopener noreferrer">
+               <i class="bx bxl-github"></i>
+         </a>
+
+         <a href="mohamedelsayedelbadwymansour@gmail.com" target="_blank" rel="noopener noreferrer">
+               <i class="bx bxl-gmail"></i>
+         </a>
+
+         <a href="https://wa.me/201156726942" target="_blank" rel="noopener noreferrer">
+               <i class="bx bxl-whatsapp"></i>
+         </a>
+      </div>
+
+
+         <div class="btn-group">
+            <a href="https://github.com/MohamedElsayedElbadwy/My_cv" class="btn" target="_blank" rel="noopener noreferrer">See my CV</a>
+            <a href="https://wa.me/201156726942" class="btn">Contact</a>
+         </div>
+
+      </div>
+
+<!-- رائد فضاء 3D -->
+      <div class="home-img">
+         <div class="stars-bg"></div>
+         <model-viewer 
+            src="Portfolio\Portfolio\scene.gltf" 
+            alt="3D Astronaut"
+            auto-rotate 
+            camera-controls
+            autoplay 
+            style="width: 400px; height: 400px;"
+            rotation-per-second="60deg"
+         ></model-viewer>
+
+   </div>
+
+   </section>
+
+   <section class="about" id="about">
+      <div class="about-content">
+         <h2>About <span>Me</span></h2>
+         
+         <p>
+            I’m <strong><span>Mohamed Elsayed</span></strong>, a <strong>AI Engineer</strong> a Computer Science undergraduate at
+            <strong>Al Shorouk Academy</strong>.<br><br>
+
+aspiring AI Engineer passionate about building intelligent systems and real-world machine learning applications.
+I specialize in Machine Learning, Deep Learning, and Natural Language Processing (NLP), with hands-on experience in developing and training models using Python, Scikit-learn, PyTorch, and TensorFlow.
+I also work on deploying AI models into real-world applications using FastAPI, transforming machine learning solutions into usable products.
+I enjoy solving complex problems, exploring new AI technologies, and building data-driven systems that create real impact.            
+            With proficiency in tools such as 
+            <br><br>
+            <p>I’m always eager to explore new technologies, solve challenging problems, 
+            and deliver data-driven solutions that make a real impact.
+         </p>
+         <a href="#" class="btn">Read More</a>
+      </div>
+
+      <div class="about-img">
+         <img src="me.jpg" alt="Photo">
+      </div>
+   </section>
+
+
+   <section class="skills" id="skills">
+      <h2 class="heading">My <span>Skills</span></h2>
+
+      <div class="skills-container">
+         <div class="skill-box">
+               <i class="fa-solid fa-code"></i>
+               <h4>Coding</h4>
+               <div class="tools-logos">
+                  <img src="python-5.svg" alt="Python">
+                  <img src="psql.png" alt="SQL">
+                  <img src="sas.jpg" alt="SAS">
+                  <img src="ml.jpg" alt="Machine Learning">
+                  <img src="https://tse3.mm.bing.net/th/id/OIP.pwJVCfdAXpanjFGj-FW2fQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Deep Learning">
+                  <img src="https://cdn-icons-png.flaticon.com/512/9831/9831334.png" alt="NLP">
+                  <img src="https://miro.medium.com/v2/resize:fit:1183/1*9h_P1gUtSMt5MOJLxs3rUQ.jpeg" alt="Python Libraries">
+            </div>
+         </div>
+
+         <div class="skill-box">
+            <i class="fa-solid fa-chart-line"></i>
+            <h4>Visualization</h4>
+            <div class="tools-logos">
+               <img src="https://tse2.mm.bing.net/th/id/OIP.8nBqHdYD3TSwIdSVO8AcnAHaBe?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Matplotlib">
+               <img src="https://seeklogo.com/images/S/seaborn-logo-244EB2DEC5-seeklogo.com.png" alt="seaborn">
+               <img src="powerpoint-2.svg" alt="Power Point">
+               <img src="figma-icon.svg" alt="Figma">
+               <img src="mat.svg" alt="Matplotlib">
+               <img src="stream.svg" alt="Streamlit">
+            </div>
+         </div>
+
+         <div class="skill-box">
+            <i class="fa-solid fa-chart-line"></i>
+            <h4>AI & Cloud & Big data</h4>
+            <div class="tools-logos">
+               <img src="https://tse4.mm.bing.net/th/id/OIP.umfUzNjKLT1bMF25L3QPoAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="gemini">
+               <img src="https://tse1.mm.bing.net/th/id/OIP.rEkJOB_UG8J8IZhreVLAXgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="claude">
+               <img src="cgpt.png" alt="Chat GPT">
+               <img src="git-icon.svg" alt="Git">
+               <img src="github-icon-2.svg" alt="Github">
+            </div>
+         </div>
+      </div>
+   </section>
+
+
+   <section class="projects" id="projects">
+      <h2 class="heading">MY <span>Projects</span></h2>
+      <div class="projects-box">
+
+<a href="https://github.com/MohamedElsayedElbadwy/Heart-Disease-Prediction" 
+   target="_blank" 
+   class="project-card">
+
+   <img src="heart_disease.jpg" alt="Heart Disease Prediction">
+
+   <div class="project-overlay">
+      <h3>Heart Disease Prediction</h3>
+   </div>
+
+   <a href="https://github.com/MohamedElsayedElbadwy/Laptop_Price_prediction" 
+   target="_blank" 
+   class="project-card">
+
+   <img src="laptop.jpg" alt="Laptop Price Prediction">
+
+   <div class="project-overlay">
+      <h3>Laptop Price Prediction</h3>
+   </div>
+
+</a>
+      
+<a href="https://github.com/MohamedElsayedElbadwy/Car-Price-Prediction" 
+   target="_blank" 
+   class="project-card">
+
+   <img src="car_price.jpg" alt="Car Price Prediction">
+
+   <div class="project-overlay">
+      <h3>Car Price Prediction</h3>
+   </div>
+
+</a>
+      
+<a href="https://github.com/MohamedElsayedElbadwy/loan_status_prediction" 
+   target="_blank" 
+   class="project-card">
+
+   <img src="loan_prediction.jpg" alt="Loan Status Prediction">
+
+   <div class="project-overlay">
+      <h3>Loan Status Prediction</h3>
+   </div>
+
+</a>
+      
+         
+      </div>
+   </section>
+
+   <section class="certifications" id="certifications">
+
+   <h2 class="heading">My <span>Certifications</span></h2>
+
+   <div class="projects-box">
+
+      <!-- Certification 1 -->
+      <a href="certi name" target="_blank" class="project-card">
+
+         <img src="Nti_certification.jpg" alt="Nti_certification">
+
+         <div class="project-overlay">
+            <h3>Nti_certification Machine Learning</h3>
+         </div>
+
+      </a>
+
+
+      <!-- Certification 2 -->
+      <a href="certi name" target="_blank" class="project-card">
+
+         <img src="Huawei_certfication.jpg" alt=" Huawei_certification Machine Learning">
+
+         <div class="project-overlay">
+            <h3>Huawei_certification Machine Learning</h3>
+         </div>
+
+      </a>
+
+
+      <!-- Certification 3 -->
+      <a href="certi name" target="_blank" class="project-card">
+
+         <img src="Nividia_certification.jpg" alt="Nvidia_certification ">
+
+         <div class="project-overlay">
+            <h3>Nvidia_certification Deep learning</h3>
+         </div>
+
+      </a>
+
+            <!-- Certification 4 -->
+      <a href="" target="_blank" class="project-card">
+
+         <img src="IEEE_Certifacation.jpg" alt="IEEE_Certification ">
+
+         <div class="project-overlay">
+            <h3>IEEE_Certification</h3>
+         </div>
+
+      </a>
+
+      </a>
+
+            <!-- Certification 4 -->
+      <a href="" target="_blank" class="project-card">
+
+         <img src="data_camp_certfication.jpg" alt="data_camp_certification ">
+
+         <div class="project-overlay">
+            <h3>data_camp_certification</h3>
+         </div>
+</a>
+
+            <!-- Certification 4 -->
+      <a href="" target="_blank" class="project-card">
+
+         <img src="udemy1.jpg" alt="udemy_certification ">
+
+         <div class="project-overlay">
+            <h3>udemy_certification</h3>
+         </div>
+</a>
+
+            <!-- Certification 4 -->
+      <a href="" target="_blank" class="project-card">
+
+         <img src="udemy2.jpg" alt="udemy_certification ">
+
+         <div class="project-overlay">
+            <h3>udemy_certification</h3>
+         </div>
+</a>
+
+            <!-- Certification 4 -->
+      <a href="" target="_blank" class="project-card">
+
+         <img src="udemy3.jpg" alt="udemy_certification ">
+
+         <div class="project-overlay">
+            <h3>udemy_certification</h3>
+         </div>
+
+      </a>
+
+   </div>
+
+</section>
+
+   <section class="contact" id="contact">
+      <h2 class="heading">Contact <span>Me</span></h2>
+
+      <form action="https://formspree.io/f/xwpwdqpw" method="POST">
+      <div class="input-group">
+         <div class="input-box">
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+         </div>
+         <div class="input-box">
+            <input type="number" name="phone" placeholder="Phone Number">
+            <input type="text" name="subject" placeholder="Subject">
+         </div>
+      </div>
+
+      <div class="input-group-2">
+         <textarea name="message" placeholder="Your Message" required></textarea>
+         <input type="submit" value="Send Message" class="btn">
+      </div>
+      </form>
+
+      </div>
+   </section>
+
+   <footer class="footer">
+         <div class="social-icons">
+            <a href="https://www.linkedin.com/in/mohamad-elsayed-b26955348?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noopener noreferrer">
+               <i class="bx bxl-linkedin-square"></i>
+            </a>
+
+            <a href="https://github.com/MohamedElsayedElbadwy" target="_blank" rel="noopener noreferrer">
+               <i class="bx bxl-github"></i>
+            </a>
+
+            <a href="mohamedelsayedelbadwymansour@gmail.com" target="_blank" rel="noopener noreferrer">
+               <i class="bx bxl-gmail"></i>
+            </a>
+
+            <a href="https://wa.me/201156726942" target="_blank" rel="noopener noreferrer">
+               <i class="bx bxl-whatsapp"></i>
+            </a>
+         </div>
+
+         
+   </footer>
+
+
+
+
+</body>
+</html>
